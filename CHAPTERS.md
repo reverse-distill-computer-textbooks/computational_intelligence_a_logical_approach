@@ -1,0 +1,18 @@
+# Chapter index
+
+- [Start here](start.md)
+- [1. Intelligence as reasoning in an environment](chapters/01.md)
+- [2. From a rule language to answers](chapters/02.md)
+- [3. Applying definite rules without mistaking the model for the world](chapters/03.md)
+- [4. Searching when the answer is not immediately visible](chapters/04.md)
+- [5. Representing what a problem means](chapters/05.md)
+- [6. Building, explaining, and debugging knowledge systems](chapters/06.md)
+- [7. Reasoning when facts are incomplete or constrained](chapters/07.md)
+- [8. Representing change and constructing plans](chapters/08.md)
+- [9. Making and revising assumptions](chapters/09.md)
+- [10. From uncertain evidence to decisions](chapters/10.md)
+- [11. Choosing what to learn and where to generalize](chapters/11.md)
+- [12. Reasoning inside a running system](chapters/12.md)
+- [Appendix A. A vocabulary for checking reasoning](chapters/a.md)
+- [Appendix B. Reading and testing Prolog programs](chapters/b.md)
+- [Appendix C. Implementation patterns for reasoning systems](chapters/c.md)

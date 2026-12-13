@@ -1,0 +1,82 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "1. Intelligence as reasoning in an environment",
+    "part": "Representation and inference"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "2. From a rule language to answers",
+    "part": "Representation and inference"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "3. Applying definite rules without mistaking the model for the world",
+    "part": "Representation and inference"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "4. Searching when the answer is not immediately visible",
+    "part": "Search and engineering"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "5. Representing what a problem means",
+    "part": "Search and engineering"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "6. Building, explaining, and debugging knowledge systems",
+    "part": "Search and engineering"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "7. Reasoning when facts are incomplete or constrained",
+    "part": "Logic and planning"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "8. Representing change and constructing plans",
+    "part": "Logic and planning"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "9. Making and revising assumptions",
+    "part": "Logic and planning"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10. From uncertain evidence to decisions",
+    "part": "Uncertainty, learning and agents"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11. Choosing what to learn and where to generalize",
+    "part": "Uncertainty, learning and agents"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12. Reasoning inside a running system",
+    "part": "Uncertainty, learning and agents"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "Appendix A. A vocabulary for checking reasoning",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "Appendix B. Reading and testing Prolog programs",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/c.md",
+    "title": "Appendix C. Implementation patterns for reasoning systems",
+    "part": "Appendices"
+  }
+]
